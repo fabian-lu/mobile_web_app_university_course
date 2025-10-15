@@ -1,0 +1,31 @@
+# Laravel
+/Anna/vendor/
+/Anna/node_modules/
+/Anna/public/hot
+/Anna/public/storage
+/Anna/storage/*.key
+/Anna/.env
+/Anna/.env.backup
+/Anna/.phpunit.result.cache
+/Anna/Homestead.json
+/Anna/Homestead.yaml
+/Anna/npm-debug.log
+/Anna/yarn-error.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Credentials (keep these out of version control - SECURITY!)
+**/client-secret.json
+**/*credentials*.json
+**/projektseminartest*.json
+Anna/client-secret.json
+Anna/projektseminartest-necehf-5787d7a364a2.json
