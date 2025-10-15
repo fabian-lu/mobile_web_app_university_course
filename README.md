@@ -4,7 +4,7 @@
 
 ## ⚠️ Historical Context
 
-This project was developed **before the era of modern LLMs** (pre-ChatGPT). At the time, the state-of-the-art for conversational AI required using Google's **Dialogflow** for natural language processing. Much of the complexity in this codebase stems from working within those constraints and my limited experience at the time.
+This project was developed **before the era of modern LLMs** (pre-ChatGPT). At the time, the state-of-the-art for conversational AI required using e.g. Google's **Dialogflow** for natural language processing. Much of the complexity in this codebase stems from working within those constraints and my limited experience at the time.
 
 **Language Note:** Most of the application interface, code comments, and documentation are in **German**, as this was a German university project.
 
@@ -20,48 +20,6 @@ This project was developed **before the era of modern LLMs** (pre-ChatGPT). At t
 - 🍽️ Cafeteria (Mensa) opening hours and menus
 - 📧 University news and announcements
 - 🌤️ Weather information
-
-## Screenshots
-
-### Chat Interface
-The main conversational interface where students interact with Anna:
-
-![Chat Layout](images/chat_layout.png)
-
-### Login Page
-User authentication for personalized access:
-
-![Login Page](images/login_page.png)
-
-### Notification Center
-Stay updated with university announcements:
-
-![Notification Center](images/notification_center.png)
-
-### Map Integration
-Campus navigation with integrated maps:
-
-![Map Integration](images/map_integration.png)
-
-### Calendar Integration
-Export events and exam schedules to PDF:
-
-![PDF Calendar Integration](images/pdf_calendar_inttegration.png)
-
-### Lecture Videos
-Access to recorded lectures:
-
-![Lecture Video](images/lecture_video.png)
-
-### System Architecture
-MVC architecture overview:
-
-![MVC System Overview](images/mvc_system_overwview.png)
-
-### Database Design
-Entity-Relationship Model:
-
-![ERM](images/ERM.png)
 
 ## Technology Stack
 
@@ -104,6 +62,16 @@ anna_university_project/
 └── report.pdf                     # Full project documentation (German)
 ```
 
+### System Architecture
+MVC architecture overview:
+
+![MVC System Overview](images/mvc_system_overwview.png)
+
+### Database Design
+Entity-Relationship Model:
+
+![ERM](images/ERM.png)
+
 ## Documentation
 
 - **`Anna_Anleitung.pdf`** - Brief user guide explaining how to interact with Anna
@@ -113,6 +81,39 @@ anna_university_project/
   - Implementation details
   - Testing and evaluation
   - Team organization and workflow
+
+## Screenshots
+
+### Chat Interface
+The main conversational interface where students interact with Anna:
+
+![Chat Layout](images/chat_layout.png)
+
+### Login Page
+User authentication for personalized access:
+
+![Login Page](images/login_page.png)
+
+### Notification Center
+Stay updated with university announcements:
+
+![Notification Center](images/notification_center.png)
+
+### Map Integration
+Campus navigation with integrated maps:
+
+![Map Integration](images/map_integration.png)
+
+### Calendar Integration
+Export events and exam schedules to PDF:
+
+![PDF Calendar Integration](images/pdf_calendar_inttegration.png)
+
+### Lecture Videos
+Access to recorded lectures:
+
+![Lecture Video](images/lecture_video.png)
+
 
 ## What I Learned (The Hard Way)
 
@@ -267,11 +268,3 @@ This project was an invaluable learning experience. While it has many flaws by t
 - Team collaboration and version control
 
 Every mistake in this codebase became a lesson that improved my subsequent projects. That's what makes it worth preserving - not as an example of good code, but as a reminder of growth and continuous learning in software engineering.
-
-## Team
-
-This was a group project developed by **Projektgruppe 5** during the summer semester 2020.
-
-## License
-
-This project was developed for educational purposes as part of a university course.
